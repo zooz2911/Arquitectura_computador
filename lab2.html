@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratorio 2 | Computación Clásica y Cuántica - UNETI</title>
+  <link rel="stylesheet" href="./reflexión/css/styles.css">
+</head>
+<body class="bg-arquitectura">
+  <div class="wrapper">
+
+    <!-- Barra de Navegación -->
+    <nav class="navbar">
+      <a href="index.html" class="brand">
+        <img src="./reflexión/img/logo.jpg" alt="Logo UNETI" class="brand-logo">
+        <span>Arquitectura Del Computador</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="actividad1.html">Actividad 1</a>
+        <a href="actividad2.html">Actividad 2</a>
+        <a href="actividad3.html">Actividad 3</a>
+        <a href="lab2.html" class="active">Lab 2</a>
+      </div>
+    </nav>
+
+    <!-- ENCABEZADO PRINCIPAL DE LABORATORIO 2 -->
+    <section class="glass-panel">
+      <div class="card-top-row" style="margin-bottom: 12px;">
+        <span class="badge" style="margin-bottom: 0;">
+          <span class="badge-dot"></span>
+          VAC-SD2 • Laboratorio 2 (v0.2.0)
+        </span>
+        <span class="activity-date">📅 Creado y publicado: 14/12/2026</span>
+      </div>
+
+      <h1 class="hero-title" style="font-size: 2.15rem; margin-top: 12px;">
+        Laboratorio 2: <span>Computación Clásica y Cuántica</span>
+      </h1>
+      <p class="hero-subtitle" style="margin-bottom: 0;">
+        Contraste técnico entre sistemas de cómputo clásicos y cuánticos (LAB-02-A1) junto con el análisis del algoritmo de Shor, su mecánica híbrida y su relevancia en seguridad informática (LAB-02-A2).
+      </p>
+
+      <div class="btn-group" style="margin-top: 18px;">
+        <a href="#lab-02-a1" class="btn-cyan" style="width: auto;">Ir a LAB-02-A1 (Comparativa) ↓</a>
+        <a href="#lab-02-a2" class="btn-outline" style="width: auto;">Ir a LAB-02-A2 (Algoritmo de Shor) ↓</a>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- ACTIVIDAD LAB-02-A1: ORGANIZADOR GRÁFICO COMPARATIVO      -->
+    <!-- ========================================================= -->
+    <section id="lab-02-a1" class="glass-panel">
+      <div class="card-top-row" style="margin-bottom: 12px;">
+        <span class="badge" style="margin-bottom: 0;">
+          <span class="badge-dot"></span>
+          LAB-02-A1 • Organizador Gráfico Comparativo
+        </span>
+        <span class="activity-date">📅 Creado: 14/12/2026 | Publicado: 14/12/2026</span>
+      </div>
+
+      <h2 style="font-size: 1.55rem; margin-top: 10px; margin-bottom: 8px;">
+        Computadoras Actuales vs. Computadores Cuánticos
+      </h2>
+      <p style="color: var(--text-muted); margin-bottom: 18px;">
+        Cuadro comparativo por dimensiones clave para contrastar el cómputo clásico basado en bits con el cómputo cuántico basado en qubits.
+      </p>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Dimensión</th>
+              <th>Computadora Clásica (Bit: 0 o 1)</th>
+              <th>Computador Cuántico (Qubit: 0, 1 o ambos a la vez)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Dimensión"><strong>Características</strong></td>
+              <td data-label="Computadora Clásica">
+                • Opera con estados binarios definidos (0 o 1).<br>
+                • Comportamiento determinista: entradas iguales generan salidas iguales.<br>
+                • Ecosistema consolidado y versátil para múltiples propósitos.
+              </td>
+              <td data-label="Computador Cuántico">
+                • Emplea qubits en superposición de estados base 0 y 1.<br>
+                • Comportamiento probabilístico: requiere repetir ejecuciones y medir distribuciones.<br>
+                • Explota fenómenos como superposición, entrelazamiento e interferencia.
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Dimensión"><strong>Arquitectura</strong></td>
+              <td data-label="Computadora Clásica">
+                • Esquema clásico de Von Neumann (CPU, memoria, buses y periféricos de E/S).<br>
+                • Circuitos integrados de silicio con compuertas lógicas convencionales.<br>
+                • Funcionamiento estable a temperatura ambiente.
+              </td>
+              <td data-label="Computador Cuántico">
+                • Coprocesador cuántico (QPU) coordinado por un controlador clásico.<br>
+                • Tecnologías variadas: superconductores, iones atrapados, fotones o átomos neutros.<br>
+                • Los diseños superconductores exigen refrigeración criogénica extrema.
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Dimensión"><strong>Almacenamiento</strong></td>
+              <td data-label="Computadora Clásica">
+                • Conserva datos en memoria volátil o persistente (RAM, SSD, HDD) y permite duplicarlos.<br>
+                • Cada registro de <em>n</em> bits representa una sola configuración entre 2<sup>n</sup> opciones.
+              </td>
+              <td data-label="Computador Cuántico">
+                • No mantiene memoria persistente: la decoherencia degrada el estado en instantes muy breves.<br>
+                • Un sistema de <em>n</em> qubits puede modelar combinaciones en un espacio de 2<sup>n</sup> estados.<br>
+                • Sujeto al teorema de no clonación sobre estados cuánticos arbitrarios.
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Dimensión"><strong>Dispositivos</strong></td>
+              <td data-label="Computadora Clásica">
+                • Desde smartphones, laptops y PC de escritorio hasta servidores y clústeres.<br>
+                • Acceso cotidiano y generalizado en hogares, empresas e industrias.
+              </td>
+              <td data-label="Computador Cuántico">
+                • Hardware especializado de laboratorio con criostatos, control de microondas/láseres y blindaje.<br>
+                • Acceso habitual vía plataformas en la nube (IBM Quantum, Amazon Braket, Azure Quantum).<br>
+                • Sin presencia en el mercado de consumo doméstico.
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Dimensión"><strong>Programación</strong></td>
+              <td data-label="Computadora Clásica">
+                • Lenguajes establecidos (Python, C++, Java, JavaScript) con amplio soporte de librerías.<br>
+                • Lógica basada en instrucciones secuenciales, bifurcaciones y bucles.
+              </td>
+              <td data-label="Computador Cuántico">
+                • Construcción de circuitos mediante compuertas cuánticas (Hadamard, CNOT, rotaciones).<br>
+                • Entornos como Qiskit, Cirq o Q#, habitualmente integrados desde Python.<br>
+                • Apoyado en álgebra lineal, matrices unitarias y fundamentos cuánticos.
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Dimensión"><strong>Funcionamiento</strong></td>
+              <td data-label="Computadora Clásica">
+                • Ejecuta ciclos de búsqueda, decodificación y ejecución de instrucciones.<br>
+                • Avanza de forma secuencial o paralela repartiendo tareas entre núcleos.<br>
+                • Muchas operaciones lógicas no son reversibles a nivel de compuerta.
+              </td>
+              <td data-label="Computador Cuántico">
+                • Secuencia general: preparar estado inicial, aplicar compuertas y efectuar la medición.<br>
+                • La interferencia constructiva/destructiva favorece los estados solución.<br>
+                • Evolución unitaria reversible hasta el momento de la medición.
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Dimensión"><strong>Modelos Destacados</strong></td>
+              <td data-label="Computadora Clásica">
+                • Supercomputadoras de exaescala como Frontier y El Capitan.<br>
+                • Familias Intel Core, AMD Ryzen y Apple Silicon, además de GPUs para cómputo paralelo.
+              </td>
+              <td data-label="Computador Cuántico">
+                • Procesadores de IBM (Condor de 1.121 qubits, Heron de 156, Nighthawk de 120 en 2025).<br>
+                • Procesadores de Google (Sycamore de 53 qubits en 2019, Willow de 105 en 2024).<br>
+                • Propuestas adicionales con iones (IonQ, Quantinuum) y enfoque topológico (Microsoft).
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Dimensión"><strong>Ventajas</strong></td>
+              <td data-label="Computadora Clásica">
+                • Alta confiabilidad física y bajísima tasa de error en operación normal.<br>
+                • Costo accesible, madurez operativa y flexibilidad para casi cualquier carga de trabajo.
+              </td>
+              <td data-label="Computador Cuántico">
+                • Ventaja asintótica en problemas concretos (factorización, búsqueda estructurada, optimización).<br>
+                • Simulación directa de sistemas físicos, químicos y nuevos materiales.<br>
+                • Nuevos esquemas de seguridad y distribución de claves.
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Dimensión"><strong>Desventajas</strong></td>
+              <td data-label="Computadora Clásica">
+                • Escalabilidad limitada en problemas combinatorios o criptográficos de gran tamaño.<br>
+                • Restricciones físicas y térmicas al reducir aún más el tamaño del transistor.<br>
+                • Elevado consumo energético en infraestructuras masivas.
+              </td>
+              <td data-label="Computador Cuántico">
+                • Vulnerabilidad al ruido y la decoherencia, exigiendo corrección cuántica de errores.<br>
+                • Altos costos de construcción, enfriamiento y mantenimiento especializado.<br>
+                • Madurez aún en desarrollo y utilidad acotada a problemas específicos.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="margin-top: 18px; color: var(--text-secondary);">
+        <p style="margin-bottom: 8px;">
+          <strong>Conclusión del contraste:</strong> El cómputo clásico sigue siendo la columna vertebral de los sistemas de información y la operación diaria; el cómputo cuántico funciona como un acelerador especializado para ciertos problemas complejos, siempre apoyado en infraestructura clásica.
+        </p>
+        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0;">
+          <strong>Referencias:</strong> IBM Quantum (2025), Google Quantum AI (2024), NIST (2024) y publicaciones divulgativas/técnicas sobre hardware cuántico (2025–2026).
+        </p>
+      </div>
+    </section>
+
+    <!-- REFLEXIÓN INDIVIDUAL LAB-02-A1 -->
+    <section class="glass-panel">
+      <div class="reflection-box">
+        <h3>💡 Reflexión de Aprendizaje Individual [LAB-02-A1 — Computación Clásica vs. Cuántica]</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 12px;">
+          <strong>Estudiante:</strong> Zambrano Avendaño, Oscar Yván &nbsp;|&nbsp;
+          <strong>C.I.:</strong> V-31.269.474 &nbsp;|&nbsp;
+          <strong>Fecha de publicación:</strong> 2026-12-14
+        </p>
+        <p style="color: var(--text-secondary); margin-bottom: 10px;">
+          <strong>Competencia técnica consolidada:</strong> Sistematicé las diferencias entre computadoras clásicas y cuánticas entendiendo que no compiten como reemplazos directos en tareas cotidianas, sino que responden a lógicas distintas (determinista con bits frente a probabilística con qubits).
+        </p>
+        <p style="color: var(--text-secondary); margin-bottom: 10px;">
+          <strong>Obstáculo encontrado y criterio de resolución:</strong> El mayor cambio de perspectiva estuvo en el manejo y conservación de la información, dado que en un sistema cuántico el estado es frágil y no se copia igual que un archivo clásico; lo aclaré contrastando la persistencia de memoria tradicional frente a la decoherencia y el control clásico del sistema.
+        </p>
+        <p style="color: var(--text-secondary); margin-bottom: 0;">
+          <strong>Aplicación profesional en TI:</strong> Tener clara esta distinción ayuda a evaluar qué procesos siguen resolviéndose de forma óptima en servidores y equipos convencionales y cómo se integran los recursos cuánticos actuales como servicios remotos especializados.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- ACTIVIDAD LAB-02-A2: INFOGRAFÍA ALGORITMO DE SHOR         -->
+    <!-- ========================================================= -->
+    <section id="lab-02-a2" class="glass-panel">
+      <div class="card-top-row" style="margin-bottom: 12px;">
+        <span class="badge" style="margin-bottom: 0;">
+          <span class="badge-dot"></span>
+          LAB-02-A2 • Infografía Técnica
+        </span>
+        <span class="activity-date">📅 Creado: 14/12/2026 | Publicado: 14/12/2026</span>
+      </div>
+
+      <h2 style="font-size: 1.55rem; margin-top: 10px; margin-bottom: 8px;">
+        Algoritmo de Shor: Funcionamiento y Aplicación Práctica
+      </h2>
+      <p style="color: var(--text-muted); margin-bottom: 18px;">
+        Síntesis visual sobre el algoritmo de factorización propuesto por Peter Shor en 1994, su flujo combinado clásico-cuántico y sus implicaciones en criptografía.
+      </p>
+
+      <div class="cards-grid" style="margin-bottom: 20px;">
+        <article class="activity-card">
+          <span class="tag" style="width: fit-content; margin-bottom: 8px;">Fundamento</span>
+          <h3>¿Qué es?</h3>
+          <p>
+            Algoritmo cuántico diseñado por <strong>Peter Shor (1994)</strong> para hallar los factores primos de un entero compuesto <em>N</em> en <strong>tiempo polinómico</strong>, superando asintóticamente a los métodos clásicos conocidos para factorización.
+          </p>
+        </article>
+
+        <article class="activity-card">
+          <span class="tag" style="width: fit-content; margin-bottom: 8px;">Dificultad Computacional</span>
+          <h3>El Problema de Factorizar</h3>
+          <p>
+            Mientras multiplicar primos grandes es rápido, revertir el producto es muy costoso. Factorizar un número de 617 dígitos como <strong>RSA-2048</strong> tomaría un tiempo astronómico en computadoras clásicas actuales.
+          </p>
+        </article>
+      </div>
+
+      <h3 style="color: var(--cyan); font-size: 1.2rem; margin-bottom: 10px;">
+        Funcionamiento (Flujo Clásico y Cuántico)
+      </h3>
+      <p style="color: var(--text-secondary); margin-bottom: 14px;">
+        El algoritmo transforma la factorización de <em>N</em> en la búsqueda del período <em>r</em> de <em>a<sup>x</sup> mod N</em>; el aporte cuántico se concentra en encontrar ese período:
+      </p>
+
+      <div class="table-container" style="margin-bottom: 20px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Etapa</th>
+              <th>Tipo de Paso</th>
+              <th>Qué ocurre en esta fase</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Etapa"><strong>1. Selección de <em>a</em></strong></td>
+              <td data-label="Tipo de Paso">Clásico</td>
+              <td data-label="Qué ocurre">Se elige un entero <em>a &lt; N</em> sin factores comunes con <em>N</em> (verificando <em>mcd(a, N) = 1</em>).</td>
+            </tr>
+            <tr>
+              <td data-label="Etapa"><strong>2. Superposición</strong></td>
+              <td data-label="Tipo de Paso">Cuántico</td>
+              <td data-label="Qué ocurre">Los qubits entran en superposición para evaluar de forma conjunta la función modular <em>a<sup>x</sup> mod N</em>.</td>
+            </tr>
+            <tr>
+              <td data-label="Etapa"><strong>3. QFT e Interferencia</strong></td>
+              <td data-label="Tipo de Paso">Cuántico</td>
+              <td data-label="Qué ocurre">La Transformada Cuántica de Fourier refuerza las señales vinculadas al período <em>r</em> (cada cuántos pasos el módulo vuelve a 1).</td>
+            </tr>
+            <tr>
+              <td data-label="Etapa"><strong>4. Medición</strong></td>
+              <td data-label="Tipo de Paso">Cuántico</td>
+              <td data-label="Qué ocurre">Al medir los qubits se obtiene información para estimar <em>r</em>; si no resulta útil, se repite el proceso.</td>
+            </tr>
+            <tr>
+              <td data-label="Etapa"><strong>5. Obtención de Factores</strong></td>
+              <td data-label="Tipo de Paso">Clásico</td>
+              <td data-label="Qué ocurre">Con <em>r</em> par, se calculan <em>mcd(a<sup>r/2</sup> − 1, N)</em> y <em>mcd(a<sup>r/2</sup> + 1, N)</em> para extraer los factores primos.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="background: rgba(0, 212, 255, 0.06); border: 1px solid rgba(0, 212, 255, 0.25); border-radius: 12px; padding: 18px; margin-bottom: 20px;">
+        <h3 style="color: var(--cyan); font-size: 1.15rem; margin-bottom: 10px;">
+          Ejemplo Resuelto: N = 15 con a = 7
+        </h3>
+        <ul style="padding-left: 20px; color: var(--text-secondary); display: grid; gap: 6px; margin-bottom: 0;">
+          <li><code>7¹ mod 15 = 7</code> · <code>7² mod 15 = 4</code> · <code>7³ mod 15 = 13</code> · <code>7⁴ mod 15 = 1</code>.</li>
+          <li>El valor vuelve a <code>1</code> en 4 pasos, por lo que el período es <strong>r = 4</strong>.</li>
+          <li>Con <code>r = 4</code>: <code>7^(4/2) = 49</code> → <code>mcd(48, 15) = 3</code> y <code>mcd(50, 15) = 5</code>.</li>
+          <li>Factores encontrados: <strong>15 = 3 × 5</strong>.</li>
+        </ul>
+      </div>
+
+      <h3 style="color: var(--cyan); font-size: 1.2rem; margin-bottom: 10px;">
+        Aplicación Práctica y Panorama Actual
+      </h3>
+      <ul style="padding-left: 20px; color: var(--text-secondary); display: grid; gap: 8px; margin-bottom: 14px;">
+        <li><strong>Criptografía RSA:</strong> Sistemas como HTTPS/TLS, firmas digitales, banca en línea y certificados confían en la dificultad de factorizar; un computador cuántico maduro ejecutando Shor comprometería RSA.</li>
+        <li><strong>Criptografía Poscuántica (PQC):</strong> El <strong>NIST (2024)</strong> publicó estándares resistentes a ataques cuánticos, como <strong>ML-KEM</strong>, para ir preparando la transición.</li>
+        <li><strong>Estimaciones para RSA-2048:</strong> Aunque en hardware real se han factorizado números pequeños como 15 y 21, las estimaciones de recursos para RSA-2048 han ido bajando con el tiempo: de <strong>~20 millones</strong> de qubits con ruido (Gidney y Ekerå, 2019), a <strong>~1 millón</strong> (Google Quantum AI, 2025) y alrededor de <strong>~23.000 qubits tipo «gato»</strong> (Alice &amp; Bob, 2026).</li>
+      </ul>
+
+      <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0;">
+        <strong>Referencias:</strong> Shor (1994), Gidney y Ekerå (2019), NIST (2024), Google Quantum AI (2025) y reportes sobre estimaciones de Alice &amp; Bob (2026).
+      </p>
+    </section>
+
+    <!-- REFLEXIÓN INDIVIDUAL LAB-02-A2 -->
+    <section class="glass-panel">
+      <div class="reflection-box">
+        <h3>💡 Reflexión de Aprendizaje Individual [LAB-02-A2 — Algoritmo de Shor]</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 12px;">
+          <strong>Estudiante:</strong> Zambrano Avendaño, Oscar Yván &nbsp;|&nbsp;
+          <strong>C.I.:</strong> V-31.269.474 &nbsp;|&nbsp;
+          <strong>Fecha de publicación:</strong> 2026-12-14
+        </p>
+        <p style="color: var(--text-secondary); margin-bottom: 10px;">
+          <strong>Competencia técnica consolidada:</strong> Entendí el funcionamiento del algoritmo de Shor como un flujo dividido entre cálculos clásicos y rutinas cuánticas enfocadas en hallar el período de una función modular para llegar a los factores.
+        </p>
+        <p style="color: var(--text-secondary); margin-bottom: 10px;">
+          <strong>Obstáculo encontrado y criterio de resolución:</strong> La parte más difícil de visualizar era cómo el período de la exponenciación modular lleva a los factores primos; hacer el cálculo manual con <code>N = 15</code> y <code>a = 7</code> permitió comprobar de forma concreta cómo sale <code>r = 4</code> y de ahí <code>3</code> y <code>5</code>.
+        </p>
+        <p style="color: var(--text-secondary); margin-bottom: 0;">
+          <strong>Aplicación profesional en TI:</strong> Aunque todavía no hay una ruptura práctica de claves RSA en producción, conocer la caída en las estimaciones de qubits y la llegada de estándares poscuánticos ayuda a entender por qué la seguridad de las comunicaciones debe planificarse con antelación.
+        </p>
+      </div>
+    </section>
+
+    <!-- Navegación entre páginas -->
+    <div class="btn-group" style="justify-content: space-between; margin-top: 10px;">
+      <a href="actividad3.html" class="btn-outline">← Anterior: Actividad 3</a>
+      <a href="index.html" class="btn-cyan" style="width: auto;">Volver al Portafolio ✓</a>
+    </div>
+
+    <!-- Pie de Página -->
+    <footer>
+      <span>UNETI • Arquitectura del Computador • Sesión Didáctica 2 (v0.2.0) • Oscar Yván Zambrano Avendaño (V-31.269.474)</span>
+    </footer>
+
+  </div>
+</body>
+</html>
