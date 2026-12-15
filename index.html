@@ -9,7 +9,7 @@
 <body class="bg-arquitectura">
   <div class="wrapper">
 
-   <!-- Barra de Navegación -->
+    <!-- Barra de Navegación -->
     <nav class="navbar">
       <a href="index.html" class="brand">
         <img src="./reflexión/img/logo.jpg" alt="Logo UNETI" class="brand-logo">
@@ -17,10 +17,20 @@
       </a>
       <div class="nav-links">
         <a href="index.html" class="active">Home</a>
-        <a href="actividad1.html">Actividad 1</a>
-        <a href="actividad2.html">Actividad 2</a>
-        <a href="actividad3.html">Actividad 3</a>
-        <a href="lab2.html" class="btn-cyan" style="padding: 8px 16px; width: auto;">Lab 2</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropbtn">Laboratorio 1 ▾</button>
+          <div class="nav-dropdown-content">
+            <a href="actividad1.html">Actividad 1</a>
+            <a href="actividad2.html">Actividad 2</a>
+            <a href="actividad3.html">Actividad 3</a>
+          </div>
+        </div>
+
+        <a href="lab2.html" class="nav-lab-pill">Laboratorio 2</a>
+        <span class="nav-disabled" title="Pendiente por integrar">Laboratorio 3</span>
+        <span class="nav-disabled" title="Pendiente por integrar">Laboratorio 4</span>
+        <span class="nav-disabled" title="Pendiente por integrar">Laboratorio 5</span>
       </div>
     </nav>
 
@@ -33,16 +43,17 @@
         <div class="hero-text">
           <span class="badge">
             <span class="badge-dot"></span>
-            VAC-SD1 • VERSIÓN V0.1.0 • DISPONIBLE PARA EVALUACIÓN
+            VAC-SD2 • VERSIÓN V0.2.0 • DISPONIBLE PARA EVALUACIÓN
           </span>
           <h1>Hola, soy <span>Oscar Yván Zambrano Avendaño</span></h1>
           <p class="subtitle">Estudiante de Ingeniería en Informática — UNETI</p>
           <p>
-            Evidencia académica de las prácticas de laboratorio de la Unidad Curricular Arquitectura del Computador "Sesión Didáctica 1". Integrando análisis técnico de hardware, especificación de casos de uso y reflexiones críticas.
+            Evidencia académica de las prácticas de laboratorio de la Unidad Curricular Arquitectura del Computador "Sesión Didáctica 1 y Sesión Didáctica 2". Integrando análisis técnico de hardware, computación clásica y cuántica, especificación de casos de uso y reflexiones críticas.
           </p>
 
           <div class="btn-group">
-            <a href="#contenedor-actividades" class="btn-cyan">Ver Actividades ↓</a>
+            <a href="#contenedor-actividades" class="btn-outline">Ver Laboratorio 1 ↓</a>
+            <a href="lab2.html" class="btn-cyan">Abrir Laboratorio 2 →</a>
           </div>
         </div>
 
@@ -77,8 +88,8 @@
           <div class="stat-item">
             <div class="stat-icon">📅</div>
             <div class="stat-info">
-              <h4>Noviembre 2026</h4>
-              <p>VAC-SD1 (v0.1.0)</p>
+              <h4>Diciembre 2026</h4>
+              <p>VAC-SD2 (v0.2.0)</p>
             </div>
           </div>
         </aside>
@@ -90,7 +101,7 @@
         <div class="hero-laptop-caption">
           <span class="mini-label" style="color: var(--cyan); font-size: 0.75rem; font-weight: 700; letter-spacing: 1px;">ENTORNO TÉCNICO</span>
           <h3 style="font-size: 1.2rem; margin: 8px 0;">Sistemas, Hardware y Desarrollo</h3>
-          <p style="color: var(--text-muted); font-size: 0.9rem;">Análisis práctico de componentes, diagnóstico de CPU, trazabilidad documental y organización modular.</p>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Análisis práctico de componentes, diagnóstico de CPU, computación clásica/cuántica, trazabilidad documental y organización modular.</p>
         </div>
 
         <div class="laptop-visual">
@@ -184,7 +195,7 @@
       </span>
       <h2 style="font-size: 1.5rem; margin-bottom: 10px;">Control de Versiones del Portafolio Digital</h2>
       <p style="color: var(--text-muted); margin-bottom: 16px;">
-        Versión vigente: <strong>v0.1.0</strong> (Fase 1 — Laboratorio VAC-SD1) • Responsable: Oscar Yván Zambrano Avendaño (V-31.269.474).
+        Versión vigente: <strong>v0.2.0</strong> (Fase 2 — Laboratorio VAC-SD2) • Responsable: Oscar Yván Zambrano Avendaño (V-31.269.474).
       </p>
 
       <div class="table-container">
@@ -204,14 +215,14 @@
               <td data-label="Sesión / Fase">VAC-SD1 (Fundamentos)</td>
               <td data-label="Fecha">2026-11-23</td>
               <td data-label="Descripción">Apertura del portafolio digital, portada, perfil del autor, 3 actividades prácticas de SD1, caso de uso CU-001 y reflexiones individuales.</td>
-              <td data-label="Estado">Vigente</td>
+              <td data-label="Estado">Completado</td>
             </tr>
             <tr>
               <td data-label="Versión"><strong>v0.2.0</strong></td>
-              <td data-label="Sesión / Fase">VAC-SD2 (Funcionamiento)</td>
-              <td data-label="Fecha">2026-12 (Planificada)</td>
-              <td data-label="Descripción">Integración de práctica VAC-SD2, diagrama UML 2.5.1, caso de uso CU-002 con flujos alternos/excepción y reflexión individual #2.</td>
-              <td data-label="Estado">Pendiente</td>
+              <td data-label="Sesión / Fase">VAC-SD2 (Computación Clásica y Cuántica)</td>
+              <td data-label="Fecha">2026-12-14</td>
+              <td data-label="Descripción">Integración de Laboratorio 2 (lab2.html): comparativa computación clásica vs. cuántica (LAB-02-A1), algoritmo de Shor (LAB-02-A2) y reflexiones individuales.</td>
+              <td data-label="Estado">Vigente</td>
             </tr>
             <tr>
               <td data-label="Versión"><strong>v0.3.0 – v1.0.0</strong></td>
@@ -227,7 +238,7 @@
 
     <!-- Pie de Página -->
     <footer>
-      <span>UNETI • Arquitectura del Computador • Sesión Didáctica 1 (v0.1.0) • Oscar Yván Zambrano Avendaño (V-31.269.474)</span>
+      <span>UNETI • Arquitectura del Computador • Sesión Didáctica 2 (v0.2.0) • Oscar Yván Zambrano Avendaño (V-31.269.474)</span>
     </footer>
 
   </div>
