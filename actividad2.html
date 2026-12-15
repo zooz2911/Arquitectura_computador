@@ -17,10 +17,20 @@
       </a>
       <div class="nav-links">
         <a href="index.html">Home</a>
-        <a href="actividad1.html">Actividad 1</a>
-        <a href="actividad2.html" class="active">Actividad 2</a>
-        <a href="actividad3.html">Actividad 3</a>
-        <a href="lab2.html" class="btn-cyan" style="padding: 8px 16px; width: auto;">Lab 2</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropbtn active">Laboratorio 1 ▾</button>
+          <div class="nav-dropdown-content">
+            <a href="actividad1.html">Actividad 1</a>
+            <a href="actividad2.html" class="active">Actividad 2</a>
+            <a href="actividad3.html">Actividad 3</a>
+          </div>
+        </div>
+
+        <a href="lab2.html" class="nav-lab-pill">Laboratorio 2</a>
+        <span class="nav-disabled" title="Pendiente por integrar">Laboratorio 3</span>
+        <span class="nav-disabled" title="Pendiente por integrar">Laboratorio 4</span>
+        <span class="nav-disabled" title="Pendiente por integrar">Laboratorio 5</span>
       </div>
     </nav>
 
@@ -203,7 +213,6 @@
       <a href="actividad3.html" class="btn-cyan" style="width: auto;">Siguiente: Actividad 3 →</a>
     </div>
 
-   
   </div>
 </body>
 </html>
